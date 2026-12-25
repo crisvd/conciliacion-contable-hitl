@@ -1,0 +1,2116 @@
+[
+ {
+  "tx": "T0001",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0002",
+  "kind": "exact_name",
+  "folios": [
+   13749
+  ]
+ },
+ {
+  "tx": "T0003",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0004",
+  "kind": "exact_id",
+  "folios": [
+   13940
+  ]
+ },
+ {
+  "tx": "T0005",
+  "kind": "exact_id",
+  "folios": [
+   14065
+  ]
+ },
+ {
+  "tx": "T0006",
+  "kind": "exact_id",
+  "folios": [
+   14131
+  ]
+ },
+ {
+  "tx": "T0007",
+  "kind": "wrong_folio",
+  "folios": [
+   14347
+  ]
+ },
+ {
+  "tx": "T0008",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0009",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0010",
+  "kind": "exact_id",
+  "folios": [
+   13819
+  ]
+ },
+ {
+  "tx": "T0011",
+  "kind": "exact_id",
+  "folios": [
+   14079
+  ]
+ },
+ {
+  "tx": "T0012",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0013",
+  "kind": "short_pay",
+  "folios": [
+   13958
+  ]
+ },
+ {
+  "tx": "T0014",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0015",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0016",
+  "kind": "exact_id",
+  "folios": [
+   14285
+  ]
+ },
+ {
+  "tx": "T0017",
+  "kind": "exact_id",
+  "folios": [
+   14140
+  ]
+ },
+ {
+  "tx": "T0018",
+  "kind": "exact_id",
+  "folios": [
+   13960
+  ]
+ },
+ {
+  "tx": "T0019",
+  "kind": "exact_id",
+  "folios": [
+   14390
+  ]
+ },
+ {
+  "tx": "T0020",
+  "kind": "exact_id",
+  "folios": [
+   13752
+  ]
+ },
+ {
+  "tx": "T0021",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0022",
+  "kind": "nc_grouped",
+  "folios": [
+   13762,
+   13764
+  ]
+ },
+ {
+  "tx": "T0023",
+  "kind": "tolerance",
+  "folios": [
+   13988
+  ]
+ },
+ {
+  "tx": "T0024",
+  "kind": "exact_name",
+  "folios": [
+   13855
+  ]
+ },
+ {
+  "tx": "T0025",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13954
+  ]
+ },
+ {
+  "tx": "T0026",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0027",
+  "kind": "grouped",
+  "folios": [
+   14018,
+   14020
+  ]
+ },
+ {
+  "tx": "T0028",
+  "kind": "exact_id",
+  "folios": [
+   14150
+  ]
+ },
+ {
+  "tx": "T0029",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0030",
+  "kind": "grouped",
+  "folios": [
+   14243,
+   14245,
+   14247
+  ]
+ },
+ {
+  "tx": "T0031",
+  "kind": "tolerance",
+  "folios": [
+   13772
+  ]
+ },
+ {
+  "tx": "T0032",
+  "kind": "partial",
+  "folios": [
+   13879
+  ]
+ },
+ {
+  "tx": "T0033",
+  "kind": "exact_id",
+  "folios": [
+   13875
+  ]
+ },
+ {
+  "tx": "T0034",
+  "kind": "exact_id",
+  "folios": [
+   13884
+  ]
+ },
+ {
+  "tx": "T0035",
+  "kind": "partial",
+  "folios": [
+   14320
+  ]
+ },
+ {
+  "tx": "T0036",
+  "kind": "partial",
+  "folios": [
+   14297
+  ]
+ },
+ {
+  "tx": "T0037",
+  "kind": "exact_id",
+  "folios": [
+   14382
+  ]
+ },
+ {
+  "tx": "T0038",
+  "kind": "tolerance",
+  "folios": [
+   14033
+  ]
+ },
+ {
+  "tx": "T0039",
+  "kind": "exact_id",
+  "folios": [
+   14143
+  ]
+ },
+ {
+  "tx": "T0040",
+  "kind": "exact_id",
+  "folios": [
+   13745
+  ]
+ },
+ {
+  "tx": "T0041",
+  "kind": "exact_name",
+  "folios": [
+   13842
+  ]
+ },
+ {
+  "tx": "T0042",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0043",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0044",
+  "kind": "exact_id",
+  "folios": [
+   14089
+  ]
+ },
+ {
+  "tx": "T0045",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0046",
+  "kind": "exact_name",
+  "folios": [
+   14312
+  ]
+ },
+ {
+  "tx": "T0047",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0048",
+  "kind": "exact_id",
+  "folios": [
+   14032
+  ]
+ },
+ {
+  "tx": "T0049",
+  "kind": "partial",
+  "folios": [
+   14320
+  ]
+ },
+ {
+  "tx": "T0050",
+  "kind": "partial",
+  "folios": [
+   13879
+  ]
+ },
+ {
+  "tx": "T0051",
+  "kind": "nc_grouped",
+  "folios": [
+   13918,
+   13921
+  ]
+ },
+ {
+  "tx": "T0052",
+  "kind": "exact_id",
+  "folios": [
+   13989
+  ]
+ },
+ {
+  "tx": "T0053",
+  "kind": "short_pay",
+  "folios": [
+   14042
+  ]
+ },
+ {
+  "tx": "T0054",
+  "kind": "tolerance",
+  "folios": [
+   14366
+  ]
+ },
+ {
+  "tx": "T0055",
+  "kind": "grouped",
+  "folios": [
+   14170,
+   14172,
+   14174
+  ]
+ },
+ {
+  "tx": "T0056",
+  "kind": "tolerance",
+  "folios": [
+   13887
+  ]
+ },
+ {
+  "tx": "T0057",
+  "kind": "short_pay",
+  "folios": [
+   13943
+  ]
+ },
+ {
+  "tx": "T0058",
+  "kind": "wrong_folio",
+  "folios": [
+   13950
+  ]
+ },
+ {
+  "tx": "T0059",
+  "kind": "exact_name",
+  "folios": [
+   14154
+  ]
+ },
+ {
+  "tx": "T0060",
+  "kind": "exact_id",
+  "folios": [
+   14274
+  ]
+ },
+ {
+  "tx": "T0061",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0062",
+  "kind": "partial",
+  "folios": [
+   13872
+  ]
+ },
+ {
+  "tx": "T0063",
+  "kind": "exact_name",
+  "folios": [
+   14029
+  ]
+ },
+ {
+  "tx": "T0064",
+  "kind": "exact_id",
+  "folios": [
+   14087
+  ]
+ },
+ {
+  "tx": "T0065",
+  "kind": "exact_id",
+  "folios": [
+   14152
+  ]
+ },
+ {
+  "tx": "T0066",
+  "kind": "exact_id",
+  "folios": [
+   14305
+  ]
+ },
+ {
+  "tx": "T0067",
+  "kind": "tolerance",
+  "folios": [
+   14310
+  ]
+ },
+ {
+  "tx": "T0068",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0069",
+  "kind": "exact_id",
+  "folios": [
+   14353
+  ]
+ },
+ {
+  "tx": "T0070",
+  "kind": "exact_id",
+  "folios": [
+   13858
+  ]
+ },
+ {
+  "tx": "T0071",
+  "kind": "wrong_folio",
+  "folios": [
+   13880
+  ]
+ },
+ {
+  "tx": "T0072",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0073",
+  "kind": "exact_name",
+  "folios": [
+   14113
+  ]
+ },
+ {
+  "tx": "T0074",
+  "kind": "grouped",
+  "folios": [
+   13790,
+   13791
+  ]
+ },
+ {
+  "tx": "T0075",
+  "kind": "exact_id",
+  "folios": [
+   14127
+  ]
+ },
+ {
+  "tx": "T0076",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0077",
+  "kind": "exact_id",
+  "folios": [
+   13706
+  ]
+ },
+ {
+  "tx": "T0078",
+  "kind": "exact_id",
+  "folios": [
+   13721
+  ]
+ },
+ {
+  "tx": "T0079",
+  "kind": "exact_name",
+  "folios": [
+   13996
+  ]
+ },
+ {
+  "tx": "T0080",
+  "kind": "exact_id",
+  "folios": [
+   14056
+  ]
+ },
+ {
+  "tx": "T0081",
+  "kind": "exact_id",
+  "folios": [
+   14301
+  ]
+ },
+ {
+  "tx": "T0082",
+  "kind": "exact_id",
+  "folios": [
+   13746
+  ]
+ },
+ {
+  "tx": "T0083",
+  "kind": "exact_id",
+  "folios": [
+   13824
+  ]
+ },
+ {
+  "tx": "T0084",
+  "kind": "exact_id",
+  "folios": [
+   14266
+  ]
+ },
+ {
+  "tx": "T0085",
+  "kind": "partial",
+  "folios": [
+   14297
+  ]
+ },
+ {
+  "tx": "T0086",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13731
+  ]
+ },
+ {
+  "tx": "T0087",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0088",
+  "kind": "exact_id",
+  "folios": [
+   14129
+  ]
+ },
+ {
+  "tx": "T0089",
+  "kind": "partial",
+  "folios": [
+   13767
+  ]
+ },
+ {
+  "tx": "T0090",
+  "kind": "exact_id",
+  "folios": [
+   13844
+  ]
+ },
+ {
+  "tx": "T0091",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14058
+  ]
+ },
+ {
+  "tx": "T0092",
+  "kind": "exact_id",
+  "folios": [
+   14115
+  ]
+ },
+ {
+  "tx": "T0093",
+  "kind": "anulada_paid",
+  "folios": []
+ },
+ {
+  "tx": "T0094",
+  "kind": "exact_id",
+  "folios": [
+   14047
+  ]
+ },
+ {
+  "tx": "T0095",
+  "kind": "exact_id",
+  "folios": [
+   14100
+  ]
+ },
+ {
+  "tx": "T0096",
+  "kind": "exact_name",
+  "folios": [
+   14350
+  ]
+ },
+ {
+  "tx": "T0097",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0098",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0099",
+  "kind": "nc_grouped",
+  "folios": [
+   13770,
+   13771
+  ]
+ },
+ {
+  "tx": "T0100",
+  "kind": "nc_grouped",
+  "folios": [
+   14230,
+   14232
+  ]
+ },
+ {
+  "tx": "T0101",
+  "kind": "grouped",
+  "folios": [
+   14289,
+   14291,
+   14292,
+   14294
+  ]
+ },
+ {
+  "tx": "T0102",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0103",
+  "kind": "exact_id",
+  "folios": [
+   14330
+  ]
+ },
+ {
+  "tx": "T0104",
+  "kind": "grouped",
+  "folios": [
+   14357,
+   14358,
+   14361,
+   14364
+  ]
+ },
+ {
+  "tx": "T0105",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0106",
+  "kind": "exact_id",
+  "folios": [
+   13967
+  ]
+ },
+ {
+  "tx": "T0107",
+  "kind": "exact_id",
+  "folios": [
+   13975
+  ]
+ },
+ {
+  "tx": "T0108",
+  "kind": "tolerance",
+  "folios": [
+   14183
+  ]
+ },
+ {
+  "tx": "T0109",
+  "kind": "exact_id",
+  "folios": [
+   14238
+  ]
+ },
+ {
+  "tx": "T0110",
+  "kind": "partial",
+  "folios": [
+   13785
+  ]
+ },
+ {
+  "tx": "T0111",
+  "kind": "exact_name",
+  "folios": [
+   13890
+  ]
+ },
+ {
+  "tx": "T0112",
+  "kind": "grouped",
+  "folios": [
+   14195,
+   14198
+  ]
+ },
+ {
+  "tx": "T0113",
+  "kind": "exact_name",
+  "folios": [
+   13877
+  ]
+ },
+ {
+  "tx": "T0114",
+  "kind": "partial",
+  "folios": [
+   13883
+  ]
+ },
+ {
+  "tx": "T0115",
+  "kind": "exact_id",
+  "folios": [
+   13907
+  ]
+ },
+ {
+  "tx": "T0116",
+  "kind": "partial",
+  "folios": [
+   13726
+  ]
+ },
+ {
+  "tx": "T0117",
+  "kind": "exact_id",
+  "folios": [
+   13793
+  ]
+ },
+ {
+  "tx": "T0118",
+  "kind": "wrong_folio",
+  "folios": [
+   14015
+  ]
+ },
+ {
+  "tx": "T0119",
+  "kind": "exact_id",
+  "folios": [
+   13775
+  ]
+ },
+ {
+  "tx": "T0120",
+  "kind": "partial",
+  "folios": [
+   14118
+  ]
+ },
+ {
+  "tx": "T0121",
+  "kind": "exact_name",
+  "folios": [
+   14236
+  ]
+ },
+ {
+  "tx": "T0122",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0123",
+  "kind": "exact_id",
+  "folios": [
+   14300
+  ]
+ },
+ {
+  "tx": "T0124",
+  "kind": "exact_name",
+  "folios": [
+   13931
+  ]
+ },
+ {
+  "tx": "T0125",
+  "kind": "grouped",
+  "folios": [
+   13983,
+   13984
+  ]
+ },
+ {
+  "tx": "T0126",
+  "kind": "exact_id",
+  "folios": [
+   14025
+  ]
+ },
+ {
+  "tx": "T0127",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0128",
+  "kind": "grouped",
+  "folios": [
+   13728,
+   13729
+  ]
+ },
+ {
+  "tx": "T0129",
+  "kind": "grouped",
+  "folios": [
+   13739,
+   13742
+  ]
+ },
+ {
+  "tx": "T0130",
+  "kind": "exact_name",
+  "folios": [
+   13833
+  ]
+ },
+ {
+  "tx": "T0131",
+  "kind": "exact_id",
+  "folios": [
+   13904
+  ]
+ },
+ {
+  "tx": "T0132",
+  "kind": "exact_id",
+  "folios": [
+   13937
+  ]
+ },
+ {
+  "tx": "T0133",
+  "kind": "exact_id",
+  "folios": [
+   14122
+  ]
+ },
+ {
+  "tx": "T0134",
+  "kind": "wrong_folio",
+  "folios": [
+   14144
+  ]
+ },
+ {
+  "tx": "T0135",
+  "kind": "tolerance",
+  "folios": [
+   13978
+  ]
+ },
+ {
+  "tx": "T0136",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0137",
+  "kind": "exact_name",
+  "folios": [
+   14264
+  ]
+ },
+ {
+  "tx": "T0138",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13777
+  ]
+ },
+ {
+  "tx": "T0139",
+  "kind": "tolerance",
+  "folios": [
+   13794
+  ]
+ },
+ {
+  "tx": "T0140",
+  "kind": "exact_id",
+  "folios": [
+   14234
+  ]
+ },
+ {
+  "tx": "T0141",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0142",
+  "kind": "nc_grouped",
+  "folios": [
+   13797,
+   13798
+  ]
+ },
+ {
+  "tx": "T0143",
+  "kind": "exact_id",
+  "folios": [
+   14071
+  ]
+ },
+ {
+  "tx": "T0144",
+  "kind": "grouped",
+  "folios": [
+   14177,
+   14180
+  ]
+ },
+ {
+  "tx": "T0145",
+  "kind": "exact_id",
+  "folios": [
+   14372
+  ]
+ },
+ {
+  "tx": "T0146",
+  "kind": "tolerance",
+  "folios": [
+   14026
+  ]
+ },
+ {
+  "tx": "T0147",
+  "kind": "tolerance",
+  "folios": [
+   14052
+  ]
+ },
+ {
+  "tx": "T0148",
+  "kind": "grouped",
+  "folios": [
+   14184,
+   14187,
+   14190
+  ]
+ },
+ {
+  "tx": "T0149",
+  "kind": "wrong_folio",
+  "folios": [
+   13760
+  ]
+ },
+ {
+  "tx": "T0150",
+  "kind": "partial",
+  "folios": [
+   13785
+  ]
+ },
+ {
+  "tx": "T0151",
+  "kind": "nc_grouped",
+  "folios": [
+   14000,
+   14003
+  ]
+ },
+ {
+  "tx": "T0152",
+  "kind": "exact_id",
+  "folios": [
+   14348
+  ]
+ },
+ {
+  "tx": "T0153",
+  "kind": "exact_id",
+  "folios": [
+   14374
+  ]
+ },
+ {
+  "tx": "T0154",
+  "kind": "exact_id",
+  "folios": [
+   13723
+  ]
+ },
+ {
+  "tx": "T0155",
+  "kind": "exact_id",
+  "folios": [
+   13854
+  ]
+ },
+ {
+  "tx": "T0156",
+  "kind": "partial",
+  "folios": [
+   13872
+  ]
+ },
+ {
+  "tx": "T0157",
+  "kind": "exact_id",
+  "folios": [
+   14080
+  ]
+ },
+ {
+  "tx": "T0158",
+  "kind": "exact_id",
+  "folios": [
+   14329
+  ]
+ },
+ {
+  "tx": "T0159",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13709
+  ]
+ },
+ {
+  "tx": "T0160",
+  "kind": "short_pay",
+  "folios": [
+   13738
+  ]
+ },
+ {
+  "tx": "T0161",
+  "kind": "partial",
+  "folios": [
+   14110
+  ]
+ },
+ {
+  "tx": "T0162",
+  "kind": "anulada_paid",
+  "folios": []
+ },
+ {
+  "tx": "T0163",
+  "kind": "exact_id",
+  "folios": [
+   14175
+  ]
+ },
+ {
+  "tx": "T0164",
+  "kind": "exact_id",
+  "folios": [
+   14383
+  ]
+ },
+ {
+  "tx": "T0165",
+  "kind": "exact_id",
+  "folios": [
+   13754
+  ]
+ },
+ {
+  "tx": "T0166",
+  "kind": "nc_grouped",
+  "folios": [
+   13755,
+   13756
+  ]
+ },
+ {
+  "tx": "T0167",
+  "kind": "exact_id",
+  "folios": [
+   14007
+  ]
+ },
+ {
+  "tx": "T0168",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0169",
+  "kind": "tolerance",
+  "folios": [
+   14106
+  ]
+ },
+ {
+  "tx": "T0170",
+  "kind": "exact_name",
+  "folios": [
+   14128
+  ]
+ },
+ {
+  "tx": "T0171",
+  "kind": "exact_id",
+  "folios": [
+   13718
+  ]
+ },
+ {
+  "tx": "T0172",
+  "kind": "short_pay",
+  "folios": [
+   13803
+  ]
+ },
+ {
+  "tx": "T0173",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0174",
+  "kind": "exact_id",
+  "folios": [
+   14375
+  ]
+ },
+ {
+  "tx": "T0175",
+  "kind": "partial",
+  "folios": [
+   13767
+  ]
+ },
+ {
+  "tx": "T0176",
+  "kind": "exact_id",
+  "folios": [
+   13934
+  ]
+ },
+ {
+  "tx": "T0177",
+  "kind": "exact_id",
+  "folios": [
+   14012
+  ]
+ },
+ {
+  "tx": "T0178",
+  "kind": "tolerance",
+  "folios": [
+   14059
+  ]
+ },
+ {
+  "tx": "T0179",
+  "kind": "grouped",
+  "folios": [
+   13836,
+   13837,
+   13839
+  ]
+ },
+ {
+  "tx": "T0180",
+  "kind": "tolerance",
+  "folios": [
+   13867
+  ]
+ },
+ {
+  "tx": "T0181",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13990
+  ]
+ },
+ {
+  "tx": "T0182",
+  "kind": "exact_name",
+  "folios": [
+   14023
+  ]
+ },
+ {
+  "tx": "T0183",
+  "kind": "anulada_paid",
+  "folios": []
+ },
+ {
+  "tx": "T0184",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0185",
+  "kind": "exact_id",
+  "folios": [
+   13873
+  ]
+ },
+ {
+  "tx": "T0186",
+  "kind": "grouped",
+  "folios": [
+   13928,
+   13930
+  ]
+ },
+ {
+  "tx": "T0187",
+  "kind": "tolerance",
+  "folios": [
+   14200
+  ]
+ },
+ {
+  "tx": "T0188",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14276
+  ]
+ },
+ {
+  "tx": "T0189",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0190",
+  "kind": "exact_id",
+  "folios": [
+   13968
+  ]
+ },
+ {
+  "tx": "T0191",
+  "kind": "exact_id",
+  "folios": [
+   14053
+  ]
+ },
+ {
+  "tx": "T0192",
+  "kind": "exact_id",
+  "folios": [
+   14192
+  ]
+ },
+ {
+  "tx": "T0193",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14271
+  ]
+ },
+ {
+  "tx": "T0194",
+  "kind": "partial",
+  "folios": [
+   13883
+  ]
+ },
+ {
+  "tx": "T0195",
+  "kind": "tolerance",
+  "folios": [
+   13952
+  ]
+ },
+ {
+  "tx": "T0196",
+  "kind": "exact_id",
+  "folios": [
+   14149
+  ]
+ },
+ {
+  "tx": "T0197",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14202
+  ]
+ },
+ {
+  "tx": "T0198",
+  "kind": "exact_id",
+  "folios": [
+   14044
+  ]
+ },
+ {
+  "tx": "T0199",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0200",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0201",
+  "kind": "exact_id",
+  "folios": [
+   14137
+  ]
+ },
+ {
+  "tx": "T0202",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0203",
+  "kind": "exact_id",
+  "folios": [
+   13821
+  ]
+ },
+ {
+  "tx": "T0204",
+  "kind": "grouped",
+  "folios": [
+   13845,
+   13848,
+   13851
+  ]
+ },
+ {
+  "tx": "T0205",
+  "kind": "exact_id",
+  "folios": [
+   14072
+  ]
+ },
+ {
+  "tx": "T0206",
+  "kind": "partial",
+  "folios": [
+   14077
+  ]
+ },
+ {
+  "tx": "T0207",
+  "kind": "tolerance",
+  "folios": [
+   14092
+  ]
+ },
+ {
+  "tx": "T0208",
+  "kind": "exact_id",
+  "folios": [
+   14222
+  ]
+ },
+ {
+  "tx": "T0209",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0210",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0211",
+  "kind": "partial",
+  "folios": [
+   13726
+  ]
+ },
+ {
+  "tx": "T0212",
+  "kind": "grouped",
+  "folios": [
+   13912,
+   13913,
+   13916
+  ]
+ },
+ {
+  "tx": "T0213",
+  "kind": "exact_id",
+  "folios": [
+   13927
+  ]
+ },
+ {
+  "tx": "T0214",
+  "kind": "exact_id",
+  "folios": [
+   13977
+  ]
+ },
+ {
+  "tx": "T0215",
+  "kind": "nc_grouped",
+  "folios": [
+   14133,
+   14134
+  ]
+ },
+ {
+  "tx": "T0216",
+  "kind": "grouped",
+  "folios": [
+   14205,
+   14206,
+   14207
+  ]
+ },
+ {
+  "tx": "T0217",
+  "kind": "tolerance",
+  "folios": [
+   14282
+  ]
+ },
+ {
+  "tx": "T0218",
+  "kind": "exact_id",
+  "folios": [
+   13710
+  ]
+ },
+ {
+  "tx": "T0219",
+  "kind": "exact_id",
+  "folios": [
+   13876
+  ]
+ },
+ {
+  "tx": "T0220",
+  "kind": "tolerance",
+  "folios": [
+   13901
+  ]
+ },
+ {
+  "tx": "T0221",
+  "kind": "wrong_folio",
+  "folios": [
+   13909
+  ]
+ },
+ {
+  "tx": "T0222",
+  "kind": "exact_id",
+  "folios": [
+   13964
+  ]
+ },
+ {
+  "tx": "T0223",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0224",
+  "kind": "exact_name",
+  "folios": [
+   14108
+  ]
+ },
+ {
+  "tx": "T0225",
+  "kind": "partial",
+  "folios": [
+   14118
+  ]
+ },
+ {
+  "tx": "T0226",
+  "kind": "exact_id",
+  "folios": [
+   14210
+  ]
+ },
+ {
+  "tx": "T0227",
+  "kind": "grouped",
+  "folios": [
+   14393,
+   14396,
+   14399,
+   14400
+  ]
+ },
+ {
+  "tx": "T0228",
+  "kind": "exact_id",
+  "folios": [
+   13774
+  ]
+ },
+ {
+  "tx": "T0229",
+  "kind": "exact_id",
+  "folios": [
+   13945
+  ]
+ },
+ {
+  "tx": "T0230",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0231",
+  "kind": "exact_name",
+  "folios": [
+   13801
+  ]
+ },
+ {
+  "tx": "T0232",
+  "kind": "exact_id",
+  "folios": [
+   13896
+  ]
+ },
+ {
+  "tx": "T0233",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0234",
+  "kind": "grouped",
+  "folios": [
+   13969,
+   13970,
+   13971
+  ]
+ },
+ {
+  "tx": "T0235",
+  "kind": "tolerance",
+  "folios": [
+   13981
+  ]
+ },
+ {
+  "tx": "T0236",
+  "kind": "exact_name",
+  "folios": [
+   14085
+  ]
+ },
+ {
+  "tx": "T0237",
+  "kind": "wrong_folio",
+  "folios": [
+   14228
+  ]
+ },
+ {
+  "tx": "T0238",
+  "kind": "exact_id",
+  "folios": [
+   14061
+  ]
+ },
+ {
+  "tx": "T0239",
+  "kind": "exact_id",
+  "folios": [
+   13712
+  ]
+ },
+ {
+  "tx": "T0240",
+  "kind": "partial",
+  "folios": [
+   14110
+  ]
+ },
+ {
+  "tx": "T0241",
+  "kind": "grouped",
+  "folios": [
+   14343,
+   14345,
+   14346
+  ]
+ },
+ {
+  "tx": "T0242",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0243",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0244",
+  "kind": "short_pay",
+  "folios": [
+   14037
+  ]
+ },
+ {
+  "tx": "T0245",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14262
+  ]
+ },
+ {
+  "tx": "T0246",
+  "kind": "exact_name",
+  "folios": [
+   14068
+  ]
+ },
+ {
+  "tx": "T0247",
+  "kind": "exact_id",
+  "folios": [
+   14111
+  ]
+ },
+ {
+  "tx": "T0248",
+  "kind": "tolerance",
+  "folios": [
+   14139
+  ]
+ },
+ {
+  "tx": "T0249",
+  "kind": "exact_id",
+  "folios": [
+   13719
+  ]
+ },
+ {
+  "tx": "T0250",
+  "kind": "exact_id",
+  "folios": [
+   13925
+  ]
+ },
+ {
+  "tx": "T0251",
+  "kind": "tolerance",
+  "folios": [
+   14199
+  ]
+ },
+ {
+  "tx": "T0252",
+  "kind": "exact_id",
+  "folios": [
+   14380
+  ]
+ },
+ {
+  "tx": "T0253",
+  "kind": "exact_id",
+  "folios": [
+   13810
+  ]
+ },
+ {
+  "tx": "T0254",
+  "kind": "exact_id",
+  "folios": [
+   13939
+  ]
+ },
+ {
+  "tx": "T0255",
+  "kind": "anulada_paid",
+  "folios": []
+ },
+ {
+  "tx": "T0256",
+  "kind": "nc_grouped",
+  "folios": [
+   14083,
+   14084
+  ]
+ },
+ {
+  "tx": "T0257",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0258",
+  "kind": "grouped",
+  "folios": [
+   14248,
+   14251,
+   14254,
+   14256
+  ]
+ },
+ {
+  "tx": "T0259",
+  "kind": "exact_id",
+  "folios": [
+   14035
+  ]
+ },
+ {
+  "tx": "T0260",
+  "kind": "exact_id",
+  "folios": [
+   14050
+  ]
+ },
+ {
+  "tx": "T0261",
+  "kind": "exact_id",
+  "folios": [
+   14317
+  ]
+ },
+ {
+  "tx": "T0262",
+  "kind": "exact_id",
+  "folios": [
+   13997
+  ]
+ },
+ {
+  "tx": "T0263",
+  "kind": "exact_id",
+  "folios": [
+   14212
+  ]
+ },
+ {
+  "tx": "T0264",
+  "kind": "exact_id",
+  "folios": [
+   14283
+  ]
+ },
+ {
+  "tx": "T0265",
+  "kind": "exact_name",
+  "folios": [
+   14355
+  ]
+ },
+ {
+  "tx": "T0266",
+  "kind": "duplicate",
+  "folios": []
+ },
+ {
+  "tx": "T0267",
+  "kind": "exact_name",
+  "folios": [
+   13802
+  ]
+ },
+ {
+  "tx": "T0268",
+  "kind": "grouped",
+  "folios": [
+   13860,
+   13862,
+   13865,
+   13866
+  ]
+ },
+ {
+  "tx": "T0269",
+  "kind": "partial",
+  "folios": [
+   14075
+  ]
+ },
+ {
+  "tx": "T0270",
+  "kind": "grouped",
+  "folios": [
+   14038,
+   14041
+  ]
+ },
+ {
+  "tx": "T0271",
+  "kind": "grouped",
+  "folios": [
+   14094,
+   14096,
+   14099
+  ]
+ },
+ {
+  "tx": "T0272",
+  "kind": "exact_id",
+  "folios": [
+   13995
+  ]
+ },
+ {
+  "tx": "T0273",
+  "kind": "exact_id",
+  "folios": [
+   14240
+  ]
+ },
+ {
+  "tx": "T0274",
+  "kind": "exact_id",
+  "folios": [
+   14024
+  ]
+ },
+ {
+  "tx": "T0275",
+  "kind": "exact_name",
+  "folios": [
+   14070
+  ]
+ },
+ {
+  "tx": "T0276",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14101
+  ]
+ },
+ {
+  "tx": "T0277",
+  "kind": "wrong_folio",
+  "folios": [
+   14328
+  ]
+ },
+ {
+  "tx": "T0278",
+  "kind": "exact_id",
+  "folios": [
+   14387
+  ]
+ },
+ {
+  "tx": "T0279",
+  "kind": "tolerance",
+  "folios": [
+   14169
+  ]
+ },
+ {
+  "tx": "T0280",
+  "kind": "nc_grouped",
+  "folios": [
+   14335,
+   14338
+  ]
+ },
+ {
+  "tx": "T0281",
+  "kind": "tolerance",
+  "folios": [
+   14384
+  ]
+ },
+ {
+  "tx": "T0282",
+  "kind": "exact_id",
+  "folios": [
+   14147
+  ]
+ },
+ {
+  "tx": "T0283",
+  "kind": "exact_id",
+  "folios": [
+   14378
+  ]
+ },
+ {
+  "tx": "T0284",
+  "kind": "ambiguous_twin",
+  "folios": [
+   13780
+  ]
+ },
+ {
+  "tx": "T0285",
+  "kind": "nc_grouped",
+  "folios": [
+   13806,
+   13808
+  ]
+ },
+ {
+  "tx": "T0286",
+  "kind": "exact_id",
+  "folios": [
+   13962
+  ]
+ },
+ {
+  "tx": "T0287",
+  "kind": "partial",
+  "folios": [
+   14077
+  ]
+ },
+ {
+  "tx": "T0288",
+  "kind": "grouped",
+  "folios": [
+   14214,
+   14217,
+   14219
+  ]
+ },
+ {
+  "tx": "T0289",
+  "kind": "exact_id",
+  "folios": [
+   13905
+  ]
+ },
+ {
+  "tx": "T0290",
+  "kind": "exact_id",
+  "folios": [
+   14314
+  ]
+ },
+ {
+  "tx": "T0291",
+  "kind": "tolerance",
+  "folios": [
+   13787
+  ]
+ },
+ {
+  "tx": "T0292",
+  "kind": "short_pay",
+  "folios": [
+   14031
+  ]
+ },
+ {
+  "tx": "T0293",
+  "kind": "exact_id",
+  "folios": [
+   13942
+  ]
+ },
+ {
+  "tx": "T0294",
+  "kind": "exact_name",
+  "folios": [
+   14288
+  ]
+ },
+ {
+  "tx": "T0295",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0296",
+  "kind": "tolerance",
+  "folios": [
+   14281
+  ]
+ },
+ {
+  "tx": "T0297",
+  "kind": "tolerance",
+  "folios": [
+   13832
+  ]
+ },
+ {
+  "tx": "T0298",
+  "kind": "ambiguous_twin",
+  "folios": [
+   14126
+  ]
+ },
+ {
+  "tx": "T0299",
+  "kind": "grouped",
+  "folios": [
+   13811,
+   13813,
+   13816
+  ]
+ },
+ {
+  "tx": "T0300",
+  "kind": "exact_id",
+  "folios": [
+   13870
+  ]
+ },
+ {
+  "tx": "T0301",
+  "kind": "partial",
+  "folios": [
+   14075
+  ]
+ },
+ {
+  "tx": "T0302",
+  "kind": "out_of_scope",
+  "folios": []
+ },
+ {
+  "tx": "T0303",
+  "kind": "tolerance",
+  "folios": [
+   14010
+  ]
+ },
+ {
+  "tx": "T0304",
+  "kind": "tolerance",
+  "folios": [
+   14069
+  ]
+ },
+ {
+  "tx": "T0305",
+  "kind": "bank_fee",
+  "folios": []
+ },
+ {
+  "tx": "T0306",
+  "kind": "unknown_deposit",
+  "folios": []
+ },
+ {
+  "tx": "T0307",
+  "kind": "grouped",
+  "folios": [
+   14161,
+   14164,
+   14166,
+   14167
+  ]
+ },
+ {
+  "tx": "T0308",
+  "kind": "bank_fee",
+  "folios": []
+ }
+]

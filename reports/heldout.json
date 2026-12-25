@@ -1,0 +1,803 @@
+{
+ "config": {
+  "auto_threshold": 0.75,
+  "auto_limit": 5000000,
+  "tol_abs": 500,
+  "rounding_max": 5,
+  "subset_max": 5,
+  "subset_pool": 18,
+  "name_min_prefix": 12,
+  "name_strong": 0.8,
+  "name_weak": 0.6,
+  "name_margin": 0.2,
+  "bank_fee_max": 20000,
+  "bank_fee_patterns": [
+   "COMISION",
+   "IMPUESTO LEY",
+   "IVA COMISION",
+   "MANTENCION"
+  ]
+ },
+ "rules": {
+  "n_bank_rows": 297,
+  "auto_posted": 179,
+  "auto_rate": 0.6027,
+  "wrong_auto": 0,
+  "wrong_auto_rate_of_auto": 0.0,
+  "wrong_auto_rate_of_rows": 0.0,
+  "escalate_kinds_auto_posted": 0,
+  "automatable_rows": 214,
+  "automation_recall": 0.8364,
+  "link_precision": 0.9716,
+  "link_recall": 0.9655,
+  "pending_with_link_truth": 91,
+  "pending_truth_in_top3": 83,
+  "pending_helpful_rate": 0.9121,
+  "by_kind": {
+   "ambiguous_twin": {
+    "n": 11,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 11
+   },
+   "anulada_paid": {
+    "n": 6,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 6
+   },
+   "bank_fee": {
+    "n": 12,
+    "auto": 12,
+    "auto_correct": 12,
+    "pending": 0
+   },
+   "duplicate": {
+    "n": 5,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 5
+   },
+   "exact_id": {
+    "n": 115,
+    "auto": 105,
+    "auto_correct": 105,
+    "pending": 10
+   },
+   "exact_name": {
+    "n": 29,
+    "auto": 16,
+    "auto_correct": 16,
+    "pending": 13
+   },
+   "grouped": {
+    "n": 25,
+    "auto": 17,
+    "auto_correct": 17,
+    "pending": 8
+   },
+   "nc_grouped": {
+    "n": 13,
+    "auto": 11,
+    "auto_correct": 11,
+    "pending": 2
+   },
+   "out_of_scope": {
+    "n": 7,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 7
+   },
+   "partial": {
+    "n": 28,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 28
+   },
+   "short_pay": {
+    "n": 11,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 11
+   },
+   "tolerance": {
+    "n": 20,
+    "auto": 18,
+    "auto_correct": 18,
+    "pending": 2
+   },
+   "unknown_deposit": {
+    "n": 9,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 9
+   },
+   "wrong_folio": {
+    "n": 6,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 6
+   }
+  },
+  "wrong_auto_detail": []
+ },
+ "baseline": {
+  "n_bank_rows": 297,
+  "auto_posted": 166,
+  "auto_rate": 0.5589,
+  "wrong_auto": 39,
+  "wrong_auto_rate_of_auto": 0.2349,
+  "wrong_auto_rate_of_rows": 0.1313,
+  "escalate_kinds_auto_posted": 22,
+  "automatable_rows": 214,
+  "automation_recall": 0.5935,
+  "link_precision": 0.7651,
+  "link_recall": 0.3981,
+  "pending_with_link_truth": 97,
+  "pending_truth_in_top3": 0,
+  "pending_helpful_rate": 0.0,
+  "by_kind": {
+   "ambiguous_twin": {
+    "n": 11,
+    "auto": 11,
+    "auto_correct": 9,
+    "pending": 0
+   },
+   "anulada_paid": {
+    "n": 6,
+    "auto": 1,
+    "auto_correct": 0,
+    "pending": 5
+   },
+   "bank_fee": {
+    "n": 12,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 12
+   },
+   "duplicate": {
+    "n": 5,
+    "auto": 1,
+    "auto_correct": 0,
+    "pending": 4
+   },
+   "exact_id": {
+    "n": 115,
+    "auto": 115,
+    "auto_correct": 88,
+    "pending": 0
+   },
+   "exact_name": {
+    "n": 29,
+    "auto": 29,
+    "auto_correct": 24,
+    "pending": 0
+   },
+   "grouped": {
+    "n": 25,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 25
+   },
+   "nc_grouped": {
+    "n": 13,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 13
+   },
+   "out_of_scope": {
+    "n": 7,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 7
+   },
+   "partial": {
+    "n": 28,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 28
+   },
+   "short_pay": {
+    "n": 11,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 11
+   },
+   "tolerance": {
+    "n": 20,
+    "auto": 0,
+    "auto_correct": 0,
+    "pending": 20
+   },
+   "unknown_deposit": {
+    "n": 9,
+    "auto": 3,
+    "auto_correct": 0,
+    "pending": 6
+   },
+   "wrong_folio": {
+    "n": 6,
+    "auto": 6,
+    "auto_correct": 6,
+    "pending": 0
+   }
+  },
+  "wrong_auto_detail": [
+   {
+    "tx": "T0005",
+    "kind": "duplicate",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11585,
+      2380000
+     ]
+    ],
+    "truth": []
+   },
+   {
+    "tx": "T0008",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11383,
+      238000
+     ]
+    ],
+    "truth": [
+     11437
+    ]
+   },
+   {
+    "tx": "T0025",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11250,
+      595000
+     ]
+    ],
+    "truth": [
+     11023
+    ]
+   },
+   {
+    "tx": "T0030",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11349,
+      297500
+     ]
+    ],
+    "truth": [
+     11536
+    ]
+   },
+   {
+    "tx": "T0032",
+    "kind": "ambiguous_twin",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11143,
+      159817
+     ]
+    ],
+    "truth": [
+     11146
+    ]
+   },
+   {
+    "tx": "T0035",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11267,
+      2380000
+     ]
+    ],
+    "truth": [
+     11553
+    ]
+   },
+   {
+    "tx": "T0040",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11153,
+      178500
+     ]
+    ],
+    "truth": [
+     11313
+    ]
+   },
+   {
+    "tx": "T0050",
+    "kind": "anulada_paid",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11506,
+      178500
+     ]
+    ],
+    "truth": []
+   },
+   {
+    "tx": "T0056",
+    "kind": "exact_name",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11281,
+      1190000
+     ]
+    ],
+    "truth": [
+     11002
+    ]
+   },
+   {
+    "tx": "T0070",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11341,
+      595000
+     ]
+    ],
+    "truth": [
+     11495
+    ]
+   },
+   {
+    "tx": "T0083",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11023,
+      595000
+     ]
+    ],
+    "truth": [
+     11065
+    ]
+   },
+   {
+    "tx": "T0112",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11536,
+      297500
+     ]
+    ],
+    "truth": [
+     11525
+    ]
+   },
+   {
+    "tx": "T0117",
+    "kind": "unknown_deposit",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11313,
+      178500
+     ]
+    ],
+    "truth": []
+   },
+   {
+    "tx": "T0118",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11437,
+      238000
+     ]
+    ],
+    "truth": [
+     11016
+    ]
+   },
+   {
+    "tx": "T0125",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11002,
+      1190000
+     ]
+    ],
+    "truth": [
+     11084
+    ]
+   },
+   {
+    "tx": "T0129",
+    "kind": "exact_name",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11453,
+      357000
+     ]
+    ],
+    "truth": [
+     11576
+    ]
+   },
+   {
+    "tx": "T0131",
+    "kind": "exact_name",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11065,
+      595000
+     ]
+    ],
+    "truth": [
+     11216
+    ]
+   },
+   {
+    "tx": "T0132",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11084,
+      1190000
+     ]
+    ],
+    "truth": [
+     11281
+    ]
+   },
+   {
+    "tx": "T0134",
+    "kind": "unknown_deposit",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11545,
+      88060
+     ]
+    ],
+    "truth": []
+   },
+   {
+    "tx": "T0138",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      10910,
+      178500
+     ]
+    ],
+    "truth": [
+     11275
+    ]
+   },
+   {
+    "tx": "T0145",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11337,
+      178500
+     ]
+    ],
+    "truth": [
+     10910
+    ]
+   },
+   {
+    "tx": "T0146",
+    "kind": "ambiguous_twin",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11407,
+      723758
+     ]
+    ],
+    "truth": [
+     11408
+    ]
+   },
+   {
+    "tx": "T0147",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      10979,
+      297500
+     ]
+    ],
+    "truth": [
+     11440
+    ]
+   },
+   {
+    "tx": "T0156",
+    "kind": "unknown_deposit",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11140,
+      320824
+     ]
+    ],
+    "truth": []
+   },
+   {
+    "tx": "T0157",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11553,
+      2380000
+     ]
+    ],
+    "truth": [
+     11158
+    ]
+   },
+   {
+    "tx": "T0172",
+    "kind": "exact_name",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11158,
+      2380000
+     ]
+    ],
+    "truth": [
+     11422
+    ]
+   },
+   {
+    "tx": "T0173",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11205,
+      2380000
+     ]
+    ],
+    "truth": [
+     11301
+    ]
+   },
+   {
+    "tx": "T0174",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11586,
+      238000
+     ]
+    ],
+    "truth": [
+     11089
+    ]
+   },
+   {
+    "tx": "T0189",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11221,
+      595000
+     ]
+    ],
+    "truth": [
+     11563
+    ]
+   },
+   {
+    "tx": "T0196",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11422,
+      2380000
+     ]
+    ],
+    "truth": [
+     11583
+    ]
+   },
+   {
+    "tx": "T0216",
+    "kind": "exact_name",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11525,
+      297500
+     ]
+    ],
+    "truth": [
+     11123
+    ]
+   },
+   {
+    "tx": "T0222",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      10977,
+      119000
+     ]
+    ],
+    "truth": [
+     11550
+    ]
+   },
+   {
+    "tx": "T0229",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11168,
+      595000
+     ]
+    ],
+    "truth": [
+     11091
+    ]
+   },
+   {
+    "tx": "T0230",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11440,
+      297500
+     ]
+    ],
+    "truth": [
+     11270
+    ]
+   },
+   {
+    "tx": "T0233",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11275,
+      178500
+     ]
+    ],
+    "truth": [
+     10952
+    ]
+   },
+   {
+    "tx": "T0234",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11123,
+      297500
+     ]
+    ],
+    "truth": [
+     10916
+    ]
+   },
+   {
+    "tx": "T0246",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11522,
+      1190000
+     ]
+    ],
+    "truth": [
+     11605
+    ]
+   },
+   {
+    "tx": "T0277",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11605,
+      1190000
+     ]
+    ],
+    "truth": [
+     11340
+    ]
+   },
+   {
+    "tx": "T0285",
+    "kind": "exact_id",
+    "tier": "exact_folio",
+    "conf": 0.99,
+    "proposed": [
+     [
+      11216,
+      595000
+     ]
+    ],
+    "truth": [
+     11589
+    ]
+   }
+  ]
+ }
+}

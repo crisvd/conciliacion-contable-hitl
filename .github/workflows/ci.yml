@@ -1,0 +1,26 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -t .
+      - name: Dev eval gate
+        run: python -m conciliacion eval
+      - name: Datasets are reproducible
+        run: python -m conciliacion generate && git diff --exit-code -- data
+      - name: End to end review flow
+        run: |
+          python -m conciliacion run --db work/ci.db
+          python -m conciliacion review list --db work/ci.db > work/queue.txt
+          head -3 work/queue.txt
+          python -m conciliacion panel --db work/ci.db --out work/panel.html
+          python -m conciliacion audit --db work/ci.db

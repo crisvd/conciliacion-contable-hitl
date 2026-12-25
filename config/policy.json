@@ -1,0 +1,14 @@
+{
+  "auto_threshold": 0.75,
+  "auto_limit": 5000000,
+  "tol_abs": 500,
+  "rounding_max": 5,
+  "subset_max": 5,
+  "subset_pool": 18,
+  "name_min_prefix": 12,
+  "name_strong": 0.8,
+  "name_weak": 0.6,
+  "name_margin": 0.2,
+  "bank_fee_max": 20000,
+  "bank_fee_patterns": ["COMISION", "IMPUESTO LEY", "IVA COMISION", "MANTENCION"]
+}

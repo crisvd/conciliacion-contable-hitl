@@ -1,0 +1,10 @@
+[project]
+name = "conciliacion-contable-hitl"
+version = "0.1.0"
+description = "Bank-statement to invoice reconciliation for Chile with a human in the loop: rules propose, a policy decides what may post alone, people decide the rest"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+
+[tool.setuptools]
+packages = ["conciliacion"]
