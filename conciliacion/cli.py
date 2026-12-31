@@ -61,7 +61,10 @@ def _review(a, st):
             st.reject(a.pid, a.actor, a.note)
             print("rejected", a.pid)
         elif a.action == "reassign":
-            lines = [(int(x.split(":")[0]), int(x.split(":")[1])) for x in a.lines]
+            try:
+                lines = [(int(folio), int(amount)) for folio, amount in (x.split(":") for x in a.lines)]
+            except ValueError:
+                raise ReviewError("--lines must be folio:amount pairs of integers, e.g. 1001:595000") from None
             st.reassign(a.pid, a.actor, a.note, lines, _cfg(a), accept_residual=a.accept_residual)
             print("reassigned and approved", a.pid)
     except ReviewError as e:

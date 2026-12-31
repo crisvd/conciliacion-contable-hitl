@@ -31,7 +31,7 @@ Each entry: what was decided, why, what was rejected, and what would change it. 
 **Would change it.** Never collapse them into one score.
 
 ## D7. Several things always go to a human
-Partial payments, ambiguous matches, duplicated rows, cancelled invoices, a folio of another customer, over-payments, unknown charges. **Why.** Each needs information the statement does not contain (did the customer mean to short-pay? which of two identical invoices?). The system's job there is to make the human's decision cheap: the right answer is in the top 3 shown for 87-91 % of those rows *(measured)*.
+Partial payments, ambiguous matches, duplicated rows, cancelled invoices, a folio of another customer, over-payments, a payment dated before the invoice was issued, unknown charges. (The date rule was added after the held-out run. It changes no row's status on either split: the four rows it flags were already pending.) **Why.** Each needs information the statement does not contain (did the customer mean to short-pay? which of two identical invoices?). The system's job there is to make the human's decision cheap: the right answer is in the top 3 shown for 87-91 % of those rows *(measured)*.
 
 ## D8. Residuals go to a named account, never absorbed
 **Why.** A balanced entry that hides a 480 CLP difference is still a hidden difference. Up to 5 CLP is rounding (5390), a larger short-pay within tolerance is a bank charge (5301), an over-payment is a customer advance (2101); anything beyond tolerance needs a human and an explicit `--accept-residual`.

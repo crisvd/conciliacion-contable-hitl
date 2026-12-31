@@ -22,7 +22,7 @@ Un asiento automático equivocado es caro (es silencioso y se propaga a los libr
 ## Uso
 
 ```bash
-python -m unittest discover -s tests -t .      # 69 pruebas
+python -m unittest discover -s tests -t .      # 70 pruebas
 python -m conciliacion eval                    # puntajes dev, barrido del umbral, compuerta de CI
 python -m conciliacion run                     # propone sobre data/dev en work/recon.db
 python -m conciliacion review list             # la cola de excepciones

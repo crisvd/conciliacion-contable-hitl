@@ -108,6 +108,8 @@ class TestCli(unittest.TestCase):
             self.assertEqual(main(["run", "--data", str(ROOT / "data" / "dev"), "--db", db]), 0)
             self.assertEqual(main(["review", "reject", "P-T0003", "--db", db, "--actor", "ana", "--note", "cheque sin dueno"]), 0)
             self.assertEqual(main(["review", "reject", "P-T0003", "--db", db, "--actor", "ana", "--note", "x"]), 2)
+            for bad in ("foo", "1001", "1001:x", "1:2:3"):
+                self.assertEqual(main(["review", "reassign", "P-T0007", "--db", db, "--actor", "ana", "--note", "x", "--lines", bad]), 2, bad)
             self.assertEqual(main(["panel", "--db", db, "--out", panel]), 0)
             self.assertEqual(main(["audit", "--db", db]), 0)
             self.assertIn("Cola de excepciones", Path(panel).read_text(encoding="utf-8"))

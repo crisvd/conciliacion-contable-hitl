@@ -118,6 +118,15 @@ class TestHoldsForAHuman(unittest.TestCase):
         self.assertEqual(ps[1].status, "pending")
         self.assertIn("depende_de_pendiente", ps[1].flags)
 
+    def test_payment_dated_before_the_invoice_was_issued_waits(self):
+        invs = [inv(1001, 1_190_000, issued="2026-06-20")]
+        for g in (f"TRANSF {NAME_A} {RUT_A} FACT 1001", f"TRANSFERENCIA DE {NAME_A} {RUT_A}"):
+            p = one(invs, [tx(1, 1_190_000, g, date="2026-05-05")])[0]
+            self.assertEqual(p.status, "pending", g)
+            self.assertIn("pago_anterior_a_factura", p.flags)
+        same_day = one(invs, [tx(1, 1_190_000, f"TRANSF {NAME_A} {RUT_A} FACT 1001", date="2026-06-20")])[0]
+        self.assertEqual((same_day.status, same_day.flags), ("auto_posted", []))
+
     def test_unknown_charge_is_out_of_scope_known_fee_posts(self):
         fee, other = one(self.invs, [tx(1, -4990, "COMISION MANTENCION CTA CTE"), tx(2, -500000, "PAGO PROVEEDOR")])
         self.assertEqual((fee.tier, fee.status), ("bank_fee", "auto_posted"))

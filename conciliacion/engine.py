@@ -22,7 +22,8 @@ BASE = {"exact_folio": 0.70, "tolerance": 0.60, "customer_amount": 0.55, "subset
 AUTOABLE_TIERS = {"exact_folio", "tolerance", "customer_amount", "subset", "bank_fee"}
 BLOCKING_FLAGS = {"ambiguo", "duplicado", "factura_anulada", "factura_ya_cubierta", "folio_de_otro_cliente",
                   "rut_desconocido", "pago_en_exceso", "pago_parcial", "monto_no_calza", "sin_identidad",
-                  "cargo_fuera_de_alcance", "folio_inexistente", "cliente_ambiguo", "depende_de_pendiente"}
+                  "cargo_fuera_de_alcance", "folio_inexistente", "cliente_ambiguo", "depende_de_pendiente",
+                  "pago_anterior_a_factura"}
 
 
 def confidence(tier: str, rut_hit: bool, name_state, ambiguous: bool) -> float:
@@ -335,6 +336,9 @@ def reconcile(invoices, txs, cfg: Config, applied=None, matcher=None, policy=Non
         if p.lines and held & {f for f, _ in p.lines}:
             p.flags.append("depende_de_pendiente")
             p.reason += "; toca una factura con una propuesta pendiente (un pago depende del otro)"
+        if any(ledger.inv[f].issued > tx.date for f, _ in p.lines):      # ISO dates compare as text
+            p.flags.append("pago_anterior_a_factura")
+            p.reason += "; el pago es anterior a la emision de la factura"
         p = (policy or apply_policy)(p, tx, cfg)
         if p.lines and p.tier not in ("amount_only",) and "ambiguo" not in p.flags and "cliente_ambiguo" not in p.flags:
             ledger.reserve([tuple(l) for l in p.lines])

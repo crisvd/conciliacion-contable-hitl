@@ -19,3 +19,4 @@ Likelihood and impact are the author's judgement, not measurements. "Control" sa
 | R13 | Results are over-read | H | M | README states synthetic data, same author, held-out from the same generator | readers may skip it |
 | R14 | PII or bank data in a glosa is logged or exported | M | M | none beyond "the data is synthetic"; the panel escapes HTML | a real deployment needs retention and masking rules |
 | R15 | Subset search misses a payment of 6+ invoices | L | L | capped on purpose (cost); falls to a human | such payments are not auto-resolved |
+| R16 | A payment is matched to an invoice issued after it (advance, or wrong invoice) | L | M | `pago_anterior_a_factura` blocks | real advances always need a person |
